@@ -107,8 +107,8 @@ body {
 	Object.defineProperty(window, 'devicePixelRatio', { configurable: true, get: () => Math.min(real, cap / Math.max(window.innerHeight, 1)) });
 }());
 		</script>
-<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
-<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="game/index.icon.png" />
+<link rel="apple-touch-icon" href="game/index.apple-touch-icon.png"/>
 
 
 	</head>
@@ -122,15 +122,15 @@ body {
 		</noscript>
 
 		<div id="status">
-			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="">
+			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="game/index.png" alt="">
 			<div id="load"><h1>SPEECH BUBBLES</h1><p id="load-text">正在下載遊戲（約 90 MB）……</p><p>WASD 移動　·　滑鼠轉視角　·　1 2 3 發出聲波　·　建議戴耳機</p></div>
 			<progress id="status-progress"></progress>
 			<div id="status-notice"></div>
 		</div>
 
-		<script src="index.js"></script>
+		<script src="game/index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":["--demo"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":50961120,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":["--demo"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"game/index","experimentalVK":false,"fileSizes":{"game/index.pck":50961120,"game/index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
